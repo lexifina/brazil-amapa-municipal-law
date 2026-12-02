@@ -1,0 +1,21 @@
+{
+ "corpus": "br/amapa/municipal/acts",
+ "path": "brazil/amapa/municipal/acts",
+ "acts": 14,
+ "future_branch": "futuro",
+ "publisher": "Câmaras Municipais de Amapá (SAPL)",
+ "name": "Amapá: municipal chambers",
+ "code": "BR-AP-MUNICIPAL",
+ "language": "pt",
+ "coverage": "14 acts, 14 dated versions from 2025-11-27 to 2026-09-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2025-11-27",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmaras Municipais de Amapá (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
